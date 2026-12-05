@@ -73,7 +73,7 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 ## Try it on Glama
 
-The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/meta-ads-mcp-server) shows every tool and its quality score, and lets you call the server from the browser in Glama's MCP Inspector before you install anything.
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/meta-ads-mcp-server) shows every tool the server exposes and its quality score.
 
 ## Setup by client
 
