@@ -77,6 +77,15 @@ The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/meta-ads-mcp-server)
 
 ## Setup by client
 
+### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/sprites-ai/meta-ads-mcp-server
+```
+
+Installs the hosted server from this repository's `gemini-extension.json`. Run `/mcp auth sprites` inside Gemini CLI to sign in.
+
+
 ### Claude (claude.ai and Claude Desktop)
 
 Works on Free (one custom connector), Pro, Max, Team and Enterprise.
