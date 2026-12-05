@@ -1,0 +1,31 @@
+{
+  "name": "meta-ads-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Read and change Meta (Facebook, Instagram) ads, budgets and audiences, with approval cards.",
+  "homepage": "https://www.sprites.ai/mcp/meta-ads",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/meta-ads-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "meta-ads-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}

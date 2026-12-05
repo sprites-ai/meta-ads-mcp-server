@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.sprites/meta-ads",
-  "title": "Meta Ads by Sprites",
-  "description": "Meta (Facebook, Instagram) Ads for AI agents: read results, launch and change with approval.",
-  "version": "1.0.0",
+  "title": "Meta Ads (Sprites)",
+  "description": "Read and change Meta (Facebook, Instagram) ads, budgets and audiences, with approval cards.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/meta-ads",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/meta-ads-mcp-server",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/meta-ads-mcp-server/releases/download/v1.1.0/meta-ads-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "586b51e5a842e67c4d5b332395a8350a2d0dbb4d629c272a03b326542c69ee08",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

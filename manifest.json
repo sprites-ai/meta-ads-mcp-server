@@ -1,0 +1,48 @@
+{
+  "manifest_version": "0.3",
+  "name": "meta-ads-mcp-server",
+  "display_name": "Meta Ads (Sprites)",
+  "version": "1.1.0",
+  "description": "Read and change Meta (Facebook, Instagram) ads, budgets and audiences, with approval cards.",
+  "long_description": "Read and change Meta (Facebook, Instagram) ads, budgets and audiences, with approval cards. Hosted by Sprites at https://mcp.sprites.ai/mcp. This bundle runs a small local launcher that bridges Claude Desktop to the hosted server and opens the Sprites sign-in in your browser the first time. Every change Sprites proposes waits for your approval.",
+  "author": {
+    "name": "Sprites",
+    "url": "https://www.sprites.ai"
+  },
+  "homepage": "https://www.sprites.ai/mcp/meta-ads",
+  "documentation": "https://github.com/sprites-ai/meta-ads-mcp-server#readme",
+  "support": "https://github.com/sprites-ai/meta-ads-mcp-server/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sprites-ai/meta-ads-mcp-server"
+  },
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/server.js"
+      ]
+    }
+  },
+  "tools_generated": true,
+  "keywords": [
+    "sprites",
+    "marketing",
+    "ads",
+    "mcp"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
